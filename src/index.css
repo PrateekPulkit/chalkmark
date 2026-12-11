@@ -1,0 +1,139 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #fef08a;
+    color: #1c1917;
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+}
+
+@layer utilities {
+  /* Tactile 3D Cards (100% solid shadows, soft edges, lift on hover) */
+  .card-3d {
+    border-radius: 1.75rem;
+    box-shadow: 0 6px 0 0 #1c1917;
+    transition: transform 180ms ease, box-shadow 180ms ease;
+  }
+  .card-3d:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 0 0 #1c1917;
+  }
+
+  .card-3d-blue {
+    border-radius: 1.75rem;
+    box-shadow: 0 6px 0 0 #60a5fa;
+    transition: transform 180ms ease, box-shadow 180ms ease;
+  }
+  .card-3d-blue:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 0 0 #3b82f6;
+  }
+
+  .card-3d-green {
+    border-radius: 1.75rem;
+    box-shadow: 0 6px 0 0 #4ade80;
+    transition: transform 180ms ease, box-shadow 180ms ease;
+  }
+  .card-3d-green:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 0 0 #22c55e;
+  }
+
+  .card-3d-orange {
+    border-radius: 1.75rem;
+    box-shadow: 0 6px 0 0 #fb923c;
+    transition: transform 180ms ease, box-shadow 180ms ease;
+  }
+  .card-3d-orange:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 0 0 #f97316;
+  }
+
+  .card-3d-purple {
+    border-radius: 1.75rem;
+    box-shadow: 0 6px 0 0 #a78bfa;
+    transition: transform 180ms ease, box-shadow 180ms ease;
+  }
+  .card-3d-purple:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 0 0 #8b5cf6;
+  }
+
+  /* Tactile 3D Buttons (lift on hover, press down on active) */
+  .btn-3d {
+    border-radius: 1rem;
+    box-shadow: 0 4px 0 0 #1c1917;
+    transition: transform 140ms ease, box-shadow 140ms ease, background-color 140ms ease;
+  }
+  .btn-3d:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0 0 #1c1917;
+  }
+  .btn-3d:active:not(:disabled) {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 0 #1c1917;
+  }
+
+  .btn-3d-orange {
+    border-radius: 1rem;
+    box-shadow: 0 4px 0 0 #9a3412;
+    transition: transform 140ms ease, box-shadow 140ms ease, background-color 140ms ease;
+  }
+  .btn-3d-orange:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0 0 #9a3412;
+  }
+  .btn-3d-orange:active:not(:disabled) {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 0 #9a3412;
+  }
+
+  .btn-3d-blue {
+    border-radius: 1rem;
+    box-shadow: 0 4px 0 0 #1e3a8a;
+    transition: transform 140ms ease, box-shadow 140ms ease, background-color 140ms ease;
+  }
+  .btn-3d-blue:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0 0 #1e3a8a;
+  }
+  .btn-3d-blue:active:not(:disabled) {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 0 #1e3a8a;
+  }
+
+  .btn-3d-green {
+    border-radius: 1rem;
+    box-shadow: 0 4px 0 0 #14532d;
+    transition: transform 140ms ease, box-shadow 140ms ease, background-color 140ms ease;
+  }
+  .btn-3d-green:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0 0 #14532d;
+  }
+  .btn-3d-green:active:not(:disabled) {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 0 #14532d;
+  }
+
+  .btn-3d-purple {
+    border-radius: 1rem;
+    box-shadow: 0 4px 0 0 #4c1d95;
+    transition: transform 140ms ease, box-shadow 140ms ease, background-color 140ms ease;
+  }
+  .btn-3d-purple:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0 0 #4c1d95;
+  }
+  .btn-3d-purple:active:not(:disabled) {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 0 #4c1d95;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
